@@ -1,27 +1,27 @@
 {
-  "atualizado_em": "2026-11-29T18:46",
+  "atualizado_em": "2026-11-30T23:28",
   "formatos": {
     "alerta": {
       "posts": 8,
-      "mediana_alcance": 21.5,
+      "mediana_alcance": 22.0,
       "mediana_salv_env_por_alcance": 0.0,
       "amostra": "pequena (8 de 15)"
     },
     "protocolo": {
       "posts": 10,
-      "mediana_alcance": 20.0,
-      "mediana_salv_env_por_alcance": 0.0179,
+      "mediana_alcance": 20.5,
+      "mediana_salv_env_por_alcance": 0.0162,
       "amostra": "pequena (10 de 15)"
     },
     "calculadora": {
       "posts": 3,
-      "mediana_alcance": 20,
+      "mediana_alcance": 23,
       "mediana_salv_env_por_alcance": 0.0,
       "amostra": "pequena (3 de 15)"
     },
     "saude": {
       "posts": 2,
-      "mediana_alcance": 18.5,
+      "mediana_alcance": 19.0,
       "mediana_salv_env_por_alcance": 0.0,
       "amostra": "pequena (2 de 15)"
     },
