@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-03T12:43",
+  "atualizado_em": "2026-12-04T19:15",
   "formatos": {
     "alerta": {
       "posts": 8,
-      "mediana_alcance": 22.5,
+      "mediana_alcance": 23.0,
       "mediana_salv_env_por_alcance": 0.0,
       "amostra": "pequena (8 de 15)"
     },
@@ -15,7 +15,7 @@
     },
     "calculadora": {
       "posts": 3,
-      "mediana_alcance": 28,
+      "mediana_alcance": 29,
       "mediana_salv_env_por_alcance": 0.0,
       "amostra": "pequena (3 de 15)"
     },
