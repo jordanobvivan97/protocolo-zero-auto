@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T18:46",
+  "atualizado_em": "2026-12-07T23:54",
   "formatos": {
     "alerta": {
       "posts": 8,
@@ -15,7 +15,7 @@
     },
     "calculadora": {
       "posts": 3,
-      "mediana_alcance": 29,
+      "mediana_alcance": 30,
       "mediana_salv_env_por_alcance": 0.0,
       "amostra": "pequena (3 de 15)"
     },
