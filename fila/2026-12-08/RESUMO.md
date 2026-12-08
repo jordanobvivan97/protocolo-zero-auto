@@ -1,33 +1,29 @@
-## Lote 07/12/2026 (segunda): 1 post para terça, 08/12
+## Vigia 08/12/2026 (terça, meio-dia): ALERTA explicado para hoje, 19:40
 
 | Horário | Formato | Pauta | Gancho | Capa |
 |---|---|---|---|---|
-| 19:40 | Protocolo (carrossel, 9 lâminas) | Z13 · PROTOCOLO 026 | ordem | Desligue a energia antes da água. Depois, não toque. |
+| 19:40 | Alerta explicado (carrossel, 6 lâminas) | A05 · PROTOCOLO 026 | comunicado | Quarta tem aviso laranja no Sul. O que o Inmet disse. |
 
-**Atenção, buraco no calendário:** o último post publicado foi o Protocolo 025, em 25/11. De 26/11 a 07/12 não houve lote no repositório (só os commits de métricas), então a semana 4 (Apagão e saúde: Z17, Z18, Z21, Z23, Z24) não saiu. Vale conferir se a tarefa agendada do lote ficou parada nesses dias.
+**O alerta:** Inmet, aviso laranja (perigo) de tempestade para **quarta, 09/12, das 0h às 23h59**, no PR, em SC (as 295 cidades, segundo a imprensa), no centro e norte do RS e no MS. Chuva de 30 a 60 mm/h ou 50 a 100 mm/dia, vento de 60 a 100 km/h e granizo. A Defesa Civil de SC prevê temporais desde a madrugada de quarta (começando pelo Oeste), enfraquecimento na quinta e temporais de novo na sexta; o Inmet fala em chuva no Sul até domingo (13/12). No horário do post (terça 19:40) o aviso ainda não começou: validade conferida.
 
-**Alerta (passo 1):** nenhum alerta furou a fila.
-- Defesa Civil do RS, 07/12: condições de ALERTA para tempestade com vento e granizo (risco alto de destelhamento) perto de Guaíba, Canguçu e Viamão, publicadas entre 18h33 e 19h33, todas vencendo entre 20h e 21h de hoje. Locais e já encerradas antes do horário de publicação.
-- Inmet: aviso **laranja** de tempestade para o Nordeste Rio-grandense (Caxias do Sul e região) válido para **quarta, 09/12**, das 0h às 23h59 (chuva de 30 a 60 mm/h, vento até 100 km/h), segundo matéria automática do O Tempo (07/12, 12h02). A página do aviso do Inmet não foi aberta; é aviso laranja comum de temporal de verão. Não virou post.
-- Defesa Civil de SC: as notas de 07/12 (semana com calor e chuva frequente, temporais) não abriram nesta execução (site sem resposta para o leitor). 
-- Isso reforçou a escolha da pauta: semana de temporais no Sul, com risco de destelhamento e falta de energia.
+**Por que furou a fila:** ontem o lote viu o laranja só no Nordeste Rio-grandense; hoje ele cobre SC inteira, o PR e o centro e norte do RS, com as capitais. Muda o que a família do Sul faz hoje à noite. Ângulo novo em relação ao Protocolo 019 (laranja de 18/11): a semana com 2 picos (quarta e sexta) e o "hoje à noite é a janela".
 
-**Pauta:** com o calendário das 4 semanas encerrado em 04/12, segue `volume_padrao_depois` (seg a sex). Escolhi Z13, sobra da semana 3 e a mais aderente à semana de temporais. Formato protocolo não repete o último (cenário, 025); gancho `ordem` não repete os 2 últimos (cenario, inventario). Funil de salvamento com isca inativa: CTA de salvar e mandar. Ângulo distinto do Protocolo 022 (que só tocava no quadro geral de passagem): aqui o foco é a virada "antes da água, desligue; com água, não toque", fio caído, religar e choque.
+**Remanejamento:** o Protocolo 026 previsto (Z13, energia antes da água) foi para **quarta, 09/12, 19:40, como Protocolo 027** (ver `fila/2026-12-09/RESUMO.md`). O CTA do alerta aponta para ele.
 
-### Fontes (abertas nesta execução, 07/12/2026)
-- Defesa Civil Nacional (Sedec/MIDR), Saiba como agir: Inundações (desligar aparelhos e quadro geral, fechar registro de água, móveis no alto, documentos em saco plástico; depois, voltar de dia e ver risco de desabamento): https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/informacoes-uteis/centro-nacional-de-gerenciamento-de-riscos-e-desastres-cenad/Inundaes.pdf . pagina_oficial
-- Defesa Civil Nacional (Sedec/MIDR), Saiba como agir: Alagamentos (mesmo bloco de energia e água; não voltar até o caminho estar seguro): https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/informacoes-uteis/centro-nacional-de-gerenciamento-de-riscos-e-desastres-cenad/Alagamentos.pdf . pagina_oficial
-- Governo do RS (Secom, 17/07/2026), Saiba como agir para evitar acidentes com energia elétrica (não desligar disjuntor em área inundada; cabo rompido é energizado; avaliação da instalação antes de religar; choque: não tocar na vítima, 193 e 192): https://estado.rs.gov.br/saiba-como-agir-para-evitar-acidentes-com-energia-eletrica-durante-eventos-climaticos-severos . pagina_oficial
-- Defesa Civil do RS, folder Temporais (fechar registro da água e do gás): https://defesacivil.rs.gov.br/upload/arquivos/202602/25125038-folder-temporais.pdf . pagina_oficial
+### Fontes
+- Inmet, aviso laranja de 09/12, via Jovem Pan (07/12, 09h46, "Fonte: Inmet"): https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-09-12-2026/ . imprensa_citando_oficial
+- Inmet, previsão da semana no Sul, via Olhar Digital (08/12, 08h35): https://olhardigital.com.br/2026/12/08/ciencia-e-espaco/inmet-alerta-para-chuva-frequente-e-tempo-severo-no-sul-ate-domingo . imprensa_citando_oficial
+- Defesa Civil de SC, previsão da semana, via UniTV (08/12, 09h20): https://unitv.com.br/destaque/semana-tera-temporais-e-chuva-intensa-em-santa-catarina-a-partir-desta-quarta-feira/ . imprensa_citando_oficial
+- Inmet, nomes dos níveis (amarelo perigo potencial, laranja perigo): https://portal.inmet.gov.br/noticias/temporais-deixam-o-rio-grande-do-sul-em-alerta-nesta-quinta-feira-27 . pagina_oficial
+- Defesa Civil Nacional (gov.br), SMS 40199 com o CEP: https://www.gov.br/pt-br/servicos/solicitar-cadastro-para-recebimento-de-avisos-e-alertas-de-desastres . pagina_oficial
+- Governo do RS, cadastro de alertas e Cell Broadcast: https://estado.rs.gov.br/como-se-cadastrar-para-receber-avisos-e-alertas-da-defesa-civil-no-celular . pagina_oficial
 
-### Confira (modo direto: o post sai mesmo assim)
-- [ ] Nenhuma pendência de fonte. Números do post: só 193, 192 e 199 (telefones oficiais; 193 e 192 também na página do Governo do RS).
-- [ ] Opcional: se o aviso laranja do Inmet para quarta (09/12) subir para vermelho ou a Defesa Civil de SC abrir alerta para o litoral, a vigia do meio-dia avalia um Alerta explicado.
-- [ ] Conferir por que não houve lote entre 26/11 e 07/12.
+### Confira (modo direto: o post sai às 19:40 mesmo assim)
+- [ ] **Fonte primária do aviso não abriu.** As páginas avisos.inmet.gov.br/56628 e /56629 só carregam com JavaScript; alertas2.inmet.gov.br e o portal do Inmet não puderam ser lidos nesta execução. Abrir no navegador o aviso laranja de tempestade de 09/12 e conferir: áreas (PR, SC, centro e norte do RS, MS), vigência 0h a 23h59 e os valores 30 a 60 mm/h, 50 a 100 mm/dia, 60 a 100 km/h.
+- [ ] Conferir se o Inmet subiu algum trecho para **vermelho** antes das 19:40 de hoje. Se subiu, as lâminas 2 e 3 ("Não é vermelho") precisam mudar: tire o post da fila (`fila/2026-12-08/01`) antes das 19:40.
+- [ ] Conferir em defesacivil.sc.gov.br (site não abriu na leitura automática) a "Previsão para os próximos 5 dias (08/12)": temporais na quarta a partir do Oeste e de novo na sexta.
+- [ ] Opcional: o Inmet também tem aviso laranja para quinta (10/12) em SC, PR, MS e SP (Jovem Pan, 08/12). O post não fala de quinta; se o lote de quarta achar relevante, avalia novo alerta.
 
 ### Notas
-- Gás: a cartilha nacional fala em desconectar as tubulações de gás **depois**; o folder do RS manda fechar o registro do gás **durante o temporal**. O post usa só a orientação do RS ("em temporal, feche também o registro do gás").
-- Choque: a página do RS diz para não mexer no disjuntor em área inundada e, em caso de choque, desligar o disjuntor geral só se for possível sem risco. O post mantém as duas, cada uma no seu momento.
-- Saúde: lâmina de choque é educativa, sem diagnóstico, com 193/192 e aviso de que não substitui atendimento.
-- Nenhum número da Fundação usado.
-- Lâminas conferidas uma a uma: nada cortado, destaque laranja no lugar. Sem reescrita.
+- Lâminas conferidas uma a uma: texto inteiro visível, destaque laranja no lugar. Na lâmina 2 a vírgula depois de "Santa Catarina" saiu em laranja junto com o destaque; detalhe visual, sem reescrita.
+- Nenhum número da Fundação usado. Números do post: 30 a 60 mm/h, 50 a 100 mm/dia, 60 a 100 km/h (Inmet, via imprensa), 40199 (gov.br), 193 e 199.

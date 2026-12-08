@@ -1,18 +1,19 @@
-PROTOCOLO 026 · Desligue a energia antes da água. Depois, não toque.
-Formato: Reel 30 a 40s · Funil: salvamento
+PROTOCOLO 026 · Quarta tem aviso laranja no Sul
+Formato: Reel 25 a 30s · Funil: alcance
 
-TEXTO NA TELA (0 a 3s): ANTES DA ÁGUA, DESLIGUE. COM ÁGUA, NÃO TOQUE.
+TEXTO NA TELA (0 a 3s): QUARTA TEM AVISO LARANJA NO SUL. O QUE O INMET DISSE.
 
-DIREÇÃO VISUAL: carimbo PROTOCOLO 026; ilustração de traço de um quadro de disjuntores numa parede seca, mão desligando a chave geral; corte para o mesmo quadro com linha de água desenhada até a metade e um X laranja sobre a mão; ficha de dossiê com 3 abas (ANTES, DURANTE, DEPOIS) sendo riscadas à mão; fio caído ilustrado com aviso "conta como ligado"; checklist final "antes de religar". Nada de foto real de enchente, de pessoa ou de vítima.
+DIREÇÃO VISUAL: carimbo PROTOCOLO 026 batendo na ficha; mapa do Sul em grafite com PR, SC e centro e norte do RS marcados em laranja; régua de 3 cores (amarelo, laranja, vermelho) com o laranja circulado; calendário de papel da semana com quarta e sexta riscadas em laranja e uma seta até domingo; checklist riscado à mão com lanterna e celular na tomada; celular mostrando um SMS digitado para 40199 com um CEP genérico. Nada de imagem real de tempestade, de vítima ou de estrago.
 
 NARRAÇÃO:
-Na enchente, a mesma ação salva ou machuca. Depende do momento.
-Antes da água entrar: desligue os aparelhos e o quadro geral de energia. Feche o registro de água. Em temporal, o do gás também. Móveis no alto, documentos em saco plástico.
-Se a água já chegou ao quadro: não toque. Nem no disjuntor, nem em aparelho. A água conduz eletricidade. Espere a concessionária ou o socorro.
-Fio caído conta como ligado, mesmo sem faísca. Fique longe e avise a concessionária.
-Depois: volte de dia, confira a estrutura, procure infiltração e cheiro de queimado. Peça avaliação da instalação antes de religar.
-Se alguém levar choque, não toque na pessoa. Ligue 193 ou 192.
+O Inmet emitiu aviso laranja de tempestade para quarta. Paraná, Santa Catarina, centro e norte do Rio Grande do Sul.
+Laranja quer dizer perigo. Não é o vermelho.
+Nesse aviso: chuva de 50 a 100 milímetros no dia, vento de 60 a 100 quilômetros por hora e granizo.
+E não é um dia só. A Defesa Civil de Santa Catarina prevê temporais de novo na sexta.
+Hoje à noite: celular e lanterna carregados, quintal recolhido, carro longe de árvore.
+Na hora: fique dentro, longe da janela.
+E mande o CEP da sua casa por SMS para 40199.
 
 FECHO: Protocolo arquivado. Sua família está um passo à frente.
-CTA: Salve e mande para quem mora com você.
+CTA: Siga para receber o Protocolo 027.
 LEGENDA: igual à do carrossel.
