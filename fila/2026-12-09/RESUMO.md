@@ -33,3 +33,18 @@
 - Saúde: lâmina de choque é educativa, sem diagnóstico, com 193/192 e aviso de que não substitui atendimento.
 - Nenhum número da Fundação usado.
 - Lâminas conferidas uma a uma: nada cortado, destaque laranja no lugar. Sem reescrita.
+
+## Lote 08/12/2026 (terça, noite): nada novo; 09/12 segue com o Protocolo 027
+
+**Post de quarta, 09/12:** já estava na main (Z13, Protocolo 027, 19:40, remanejado pela vigia). O calendário (`volume_padrao_depois`, seg a sex) prevê 1 post na quarta: o dia está ocupado, nenhum post novo criado. `validar.py` ok; as 9 lâminas foram renderizadas e abertas de novo: texto inteiro visível, destaque laranja no lugar, sem erro. Formato protocolo depois do alerta (026) e gancho `ordem` depois de `comunicado` e `cenario`: o portão segue valendo.
+
+**Alerta (passo 1):** nenhum alerta novo furou a fila.
+- O aviso de perigo (laranja) do Inmet para quarta, 09/12, no PR, em SC e no centro e norte do RS segue igual e já foi coberto pelo Alerta explicado 026 (publicado hoje às 19:40). Agência Brasil, 08/12 (https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-publica-aviso-meteorologico-de-temporal-para-o-sul-do-pais): rajadas acima de 60 km/h e granizo na quarta; instabilidade no Sul até domingo (13). Estadão Conteúdo, 08/12 18h35 (https://viva.com.br/noticias/inmet-alerta-para-chuvas-fortes-e-risco-de-novo-ciclone-no-sul-do-brasil.html): aviso laranja até 23h59 de quarta.
+- Nenhum aviso **vermelho** para 09 a 11/12 encontrado. Os textos de "alerta vermelho" que aparecem na busca são de 01/12 (aviso já encerrado).
+- Climatempo (empresa privada, não é órgão oficial) fala em **possível** novo ciclone extratropical e acumulados que podem passar de 300 mm em pontos isolados do oeste do RS até segunda (14). Não é alerta oficial; não virou post.
+- A página do Inmet (avisos.inmet.gov.br) e os sites da Defesa Civil de SC e do PR não foram abertos nesta execução.
+
+### Confira
+- [ ] Vigia de quarta (09/12, meio-dia): se o Inmet ou a Defesa Civil confirmarem ciclone ou subirem algum trecho para vermelho de quinta a sábado (10 a 12/12), avaliar Alerta explicado novo (o 026 só falou de quarta).
+- [ ] Este lote foi entregue na branch `lote-2026-12-09` (o push direto na main foi bloqueado nesta execução). Ele só muda este RESUMO; o post de 09/12 já está na main e sai às 19:40 sem depender deste merge.
+- [ ] Pautas livres no banco: 14 (Z07, Z10, Z17, Z18, Z20, Z21, Z23, Z24, Z26, Z27, Z31, Z32, Z34, Z36). Sem risco de acabar nas próximas 2 semanas.
