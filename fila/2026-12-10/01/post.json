@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-10-01",
+  "pauta_id": "A06",
+  "pauta_nota": "Alerta explicado fora do banco, saído do lote de 09/12: aviso laranja de vendaval do Inmet para quinta, 10/12 (RS e SC), com ciclone extratropical e números de vento diferentes entre os órgãos. O 026 cobriu a tempestade de quarta; este cobre o vento de quinta.",
+  "formato": "alerta",
+  "tipo": "carrossel",
+  "horario": "07:40",
+  "protocolo": "028",
+  "gancho_tipo": "divergencia",
+  "hipotetico": false,
+  "slides": [
+    {
+      "layout": "capa",
+      "titulo": "Vento de hoje no Sul: um órgão diz até 75 km/h, outro até **100**.",
+      "subtitulo": "Por que os números não batem e qual deles usar em casa."
+    },
+    {
+      "layout": "tabela",
+      "titulo": "Cada número tem uma área",
+      "colunas": [
+        "Quem diz",
+        "Vento (km/h)"
+      ],
+      "linhas": [
+        [
+          "Inmet",
+          "60 a 100"
+        ],
+        [
+          "Defesa Civil de SC",
+          "60 a 75"
+        ],
+        [
+          "Defesa Civil de POA",
+          "mais de 60"
+        ]
+      ],
+      "larguras": [
+        1.9,
+        1
+      ],
+      "colunas_destaque": [
+        1
+      ],
+      "nota": "Inmet: 244 cidades do RS e de SC. Defesa Civil de SC: do Extremo Oeste ao Litoral Sul. POA: Porto Alegre. Para se preparar, use o número maior da sua área."
+    },
+    {
+      "layout": "texto",
+      "etiqueta": "O que é e o que não é",
+      "contador": "Quinta, 10/12",
+      "titulo": "Ciclone é o tipo. A cor é o perigo.",
+      "texto": "O aviso do Inmet é de vendaval, vale o dia todo e é **laranja**: perigo. Não é vermelho, que é grande perigo.\n\nA Defesa Civil de Porto Alegre liga o tempo instável a um ciclone extratropical. Esse nome diz o tipo do sistema, não o tamanho do risco.\n\nNo Paraná e em parte de SC, o aviso laranja de hoje é de tempestade."
+    },
+    {
+      "layout": "ficha",
+      "etiqueta": "Agora, em casa",
+      "titulo": "Antes da rajada mais forte",
+      "itens": [
+        "Feche bem janelas e portas.",
+        "Recolha o que está solto no quintal e na sacada.",
+        "Desligue aparelhos elétricos e feche os registros de gás e água.",
+        "Em local seguro, fique até o vento diminuir."
+      ],
+      "marcados": [
+        0
+      ],
+      "nota": "Defesa Civil Nacional e Defesa Civil de Porto Alegre."
+    },
+    {
+      "layout": "ficha",
+      "etiqueta": "Na rua e depois",
+      "titulo": "Longe do que pode cair",
+      "itens": [
+        "Abrigo é prédio ou casa. Árvore e cobertura metálica frágil, não.",
+        "Carro longe de árvore, torre de transmissão e placa.",
+        "Fio caído: não encoste. Avise 193 ou 199.",
+        "Telhado com risco de desabar? Saia e avise."
+      ],
+      "marcados": [
+        0
+      ],
+      "nota": "Defesa Civil Nacional e Defesa Civil do Paraná."
+    },
+    {
+      "layout": "fechamento",
+      "titulo": "O vento passa. A sexta pede atenção.",
+      "texto": "A Defesa Civil de SC prevê **temporais** de novo na sexta. Confira o aviso do dia no Inmet e na Defesa Civil do seu estado.",
+      "cta": "Siga para receber o Protocolo 029."
+    }
+  ],
+  "legenda": "Até 75 ou até 100 km/h? Os dois números são oficiais. O Inmet dá uma faixa de 60 a 100 km/h para 244 cidades do RS e de SC. A Defesa Civil de SC fala em rajadas de 60 a 75 km/h no estado.\n\nNão é motivo de pânico. É motivo para fechar bem a casa, recolher o que está solto e deixar o carro longe de árvore e placa.\n\nO aviso laranja de vendaval vale para hoje, quinta (10/12). Avisos mudam ao longo do dia: confira a versão atual antes de sair.\n\nFontes: Inmet, avisos laranja de vendaval e de tempestade para 10/12/2026, segundo a imprensa; Defesa Civil de Santa Catarina, boletim de 09/12/2026, segundo a imprensa; Defesa Civil de Porto Alegre, alerta de 08/12/2026; Defesa Civil Nacional (MIDR), cartilha Vendaval; Defesa Civil do Paraná, como proceder em vendaval.\n\nEm emergência real, siga a Defesa Civil da sua cidade.\n\n#alerta #vendaval #defesacivil #riograndedosul #santacatarina",
+  "fontes": [
+    {
+      "orgao": "Inmet (aviso laranja de vendaval de 10/12/2026 segundo a imprensa)",
+      "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-vendaval-10-12-2026/",
+      "conferencia": "imprensa_citando_oficial",
+      "afirmacao": "Matéria de 09/12/2026 (09h32), fonte Inmet: alerta laranja (perigo) de vendaval das 0h às 23h59 de quinta (10/12) para 244 municípios do RS e de SC, incluindo Porto Alegre e Florianópolis; vento de 60 a 100 km/h; risco de queda de árvores e destelhamento. Mesmos dados na Revista Fórum (09/12, 09h38) e no Agora RS (09/12, 19h00, 'o aviso dura todo o dia').",
+      "numeros": [
+        "60",
+        "100",
+        "244"
+      ],
+      "consultado_em": "2026-12-09",
+      "pendencia": "Conferir em avisos.inmet.gov.br (aviso 56655, só abre com JavaScript) o laranja de vendaval de 10/12: 244 municípios, RS e SC, vigência 0h a 23h59, 60 a 100 km/h, e se algum trecho subiu para vermelho. A NSC Total (09/12, 12h21) escreveu que o alerta 'vale até às 00h desta quinta-feira (10)', o que contradiz as outras 3 matérias."
+    },
+    {
+      "orgao": "Inmet (aviso laranja de tempestade de 10/12/2026 segundo a imprensa)",
+      "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-10-12-2026/",
+      "conferencia": "imprensa_citando_oficial",
+      "afirmacao": "Matéria de 08/12/2026 (09h32): alerta laranja de tempestade para quinta (10/12) em SC, PR, MS e SP. A Revista Fórum (09/12, 09h38) confirma PR e SC numa versão ampliada. O post só usa a existência do aviso no PR e em parte de SC.",
+      "numeros": [],
+      "consultado_em": "2026-12-09",
+      "pendencia": "Conferir em avisos.inmet.gov.br (aviso 56654) se o laranja de tempestade de 10/12 cobre o PR e parte de SC."
+    },
+    {
+      "orgao": "Inmet (nível vermelho segundo a Agência Brasil)",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-para-tempestades-na-regiao-sul",
+      "conferencia": "imprensa_citando_oficial",
+      "afirmacao": "Matéria de 01/12/2026, usada só pelo nome dos níveis: vermelho é grande perigo, laranja é perigo. O aviso vermelho daquela data já acabou e não é citado no post.",
+      "numeros": [],
+      "consultado_em": "2026-12-09",
+      "pendencia": "Conferir no Inmet os nomes dos níveis: laranja, perigo; vermelho, grande perigo."
+    },
+    {
+      "orgao": "Defesa Civil de Santa Catarina (boletim de 09/12/2026 segundo a imprensa)",
+      "url": "https://www.riomaframix.com.br/noticia/defesa-civil-alerta-para-temporais-e-risco-de-enxurradas-em-santa-catarina-sexta-feira-preocupa/120747",
+      "conferencia": "imprensa_citando_oficial",
+      "afirmacao": "Matéria de 09/12/2026 (14h04, atualizada 15h24) sobre o boletim das 5h da Defesa Civil de SC: na quinta, rajadas de 60 a 75 km/h do Extremo Oeste ao Litoral Sul; na sexta (11/12), temporais de novo, com risco moderado a alto. A NSC Total (09/12) repete 60 a 75 km/h.",
+      "numeros": [
+        "60",
+        "75"
+      ],
+      "consultado_em": "2026-12-09",
+      "pendencia": "Conferir em defesacivil.sc.gov.br a 'Previsão para os próximos 5 dias (09/12)' (o site não abriu na leitura automática): rajadas de 60 a 75 km/h na quinta e temporais na sexta."
+    },
+    {
+      "orgao": "Defesa Civil de Porto Alegre",
+      "url": "https://prefeitura.poa.br/defesa-civil/noticias/emitido-alerta-para-chuvas-intensas-partir-desta-quarta-feira-na-capital",
+      "conferencia": "pagina_oficial",
+      "afirmacao": "Alerta de 08/12/2026 (15h33), risco alto: instabilidade associada à formação de um ciclone extratropical entre quarta (9) e quinta (10); rajadas superiores a 60 km/h; recolher objetos de pátios e sacadas, não se abrigar sob árvores, não estacionar perto delas; 199 e 193.",
+      "numeros": [
+        "60"
+      ],
+      "consultado_em": "2026-12-09"
+    },
+    {
+      "orgao": "Defesa Civil Nacional (MIDR), cartilha Vendaval",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/vendaval.pdf",
+      "conferencia": "pagina_oficial",
+      "afirmacao": "Fechar bem janelas e portas; desligar aparelhos elétricos; fechar registros de gás e água; em local seguro, ficar até o vento diminuir; não estacionar perto de árvores, torres de transmissão e placas; não ter contato com cabos caídos e avisar Defesa Civil ou Bombeiros; 199 e 193.",
+      "numeros": [],
+      "consultado_em": "2026-12-09"
+    },
+    {
+      "orgao": "Defesa Civil do Paraná",
+      "url": "https://www.defesacivil.pr.gov.br/Pagina/Veja-como-proceder-ao-receber-um-SMS-para-os-eventos-metereologicos-abaixo",
+      "conferencia": "pagina_oficial",
+      "afirmacao": "Vendaval: não se abrigar sob árvores nem coberturas metálicas frágeis; se possível, entrar numa edificação e esperar o vento passar; com risco de desabamento do telhado, sair do local e comunicar às autoridades.",
+      "numeros": [],
+      "consultado_em": "2026-12-09"
+    }
+  ],
+  "derivados": [],
+  "numeros_proprios": {},
+  "portao": {
+    "ideia_nova": true,
+    "formato_diferente_do_ultimo": true,
+    "gancho_diferente_dos_2_ultimos": true,
+    "concreto_ate_lamina_2": true,
+    "especifico_do_tema": true,
+    "numeros_com_fonte": true,
+    "sem_ficcao_como_fato": true,
+    "assinaria_com_meu_nome": true
+  },
+  "roteiro_reel": "roteiro.md"
+}
