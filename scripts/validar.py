@@ -77,6 +77,14 @@ def todos_textos(p, com_legenda=True):
         out += s.get("itens", [])
         out += [" ".join(c) for c in s.get("linhas", [])]
         out += s.get("colunas", [])
+    reel = p.get("reel") or {}
+    for c in reel.get("cenas", []):
+        for k in ("tela", "fala", "titulo", "etiqueta"):
+            if c.get(k):
+                out.append(c[k].replace("**", ""))
+        out += c.get("itens", [])
+    if reel.get("cta"):
+        out.append(reel["cta"])
     return out
 
 
@@ -167,6 +175,31 @@ def validar_post(pasta):
             erros.append("carrossel precisa terminar no fechamento com um CTA único")
     if p["tipo"] == "estatico" and (len(slides) != 1 or slides[0].get("layout") != "frase"):
         erros.append("estático é exatamente 1 lâmina 'frase'")
+    if p["tipo"] == "reel" and p.get("reel"):
+        rs = p["reel"]
+        cenas = rs.get("cenas", [])
+        if not 2 <= len(cenas) <= 7:
+            erros.append("reel de mapa precisa de 2 a 7 cenas (o fecho entra sozinho)")
+        for i, c in enumerate(cenas, 1):
+            if not c.get("tela") or not c.get("fala"):
+                erros.append(f"cena {i} do reel sem 'tela' ou sem 'fala'")
+            if c.get("visual", "mapa") not in ("mapa", "ficha"):
+                erros.append(f"cena {i}: visual deve ser 'mapa' ou 'ficha'")
+            if c.get("visual") == "ficha" and not 1 <= len(c.get("itens", [])) <= 5:
+                erros.append(f"cena {i}: ficha precisa de 1 a 5 itens")
+            if c.get("tela") and len(c["tela"].replace("**", "")) > 70:
+                erros.append(f"cena {i}: texto na tela com mais de 70 caracteres (não dá para ler no tempo da cena)")
+        if not rs.get("avisos_inmet") or not all(re.fullmatch(r"\d{4,7}", str(a)) for a in rs["avisos_inmet"]):
+            erros.append("reel de mapa precisa de 'avisos_inmet' com os ids numéricos dos avisos")
+        if not set(rs.get("ufs", ["SC"])) <= {"PR", "SC", "RS"}:
+            erros.append("reel de mapa: 'ufs' aceita só PR, SC e RS (malha do IBGE em assets/mapas)")
+        if not rs.get("cta"):
+            erros.append("reel de mapa sem 'cta'")
+        palavras = sum(len(c.get("fala", "").split()) for c in cenas) + len(rs.get("cta", "").split()) + 9
+        if palavras / 2.6 > 50:
+            erros.append(f"narração longa demais (cerca de {palavras / 2.6:.0f}s): alvo 20 a 35s")
+        if not any("inmet.gov.br" in f.get("url", "") for f in p["fontes"]):
+            erros.append("reel de mapa precisa citar o aviso do Inmet em 'fontes' (alertas2.inmet.gov.br/<id>)")
     if p["tipo"] == "reel":
         rot = pasta / p.get("roteiro_reel", "roteiro.md")
         if not rot.exists():

@@ -1,0 +1,54 @@
+name: Montar Reel de mapa
+
+# Quando um post "tipo": "reel" com bloco "reel" chega na fila sem video.mp4, baixa os avisos
+# na API do Inmet, gera a voz, monta o MP4 e a capa, grava na pasta do post e chama o publicador.
+# Pelo botão Run workflow dá para montar uma pasta qualquer (por exemplo, um exemplo de teste).
+on:
+  push:
+    branches: [main]
+    paths: ["fila/**/post.json"]
+  workflow_dispatch:
+    inputs:
+      pasta:
+        description: "Pasta do post (vazio = todos os reels pendentes da fila)"
+        required: false
+        default: ""
+
+concurrency:
+  group: montar-reel
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pillow requests edge-tts piper-tts
+          mkdir -p .piper
+          for ext in onnx onnx.json; do
+            curl -sfL -o .piper/pt_BR-faber-medium.$ext "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$ext" || true
+          done
+      - name: Montar
+        env:
+          PASTA: ${{ github.event.inputs.pasta }}
+        run: |
+          if [ -n "$PASTA" ]; then python3 scripts/reel.py "$PASTA"; else python3 scripts/reel.py --pendentes; fi
+      - name: Gravar e chamar o publicador
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "agente-pz"
+          git config user.email "agente-pz@users.noreply.github.com"
+          git add -A fila exemplos
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git commit -m "Reel montado: $(date -u +%F' '%H:%M) UTC"
+          git pull --rebase origin main && git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/publicar.yml/dispatches" -f ref=main || true
