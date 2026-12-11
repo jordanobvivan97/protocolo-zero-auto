@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-11-02",
+  "pauta_id": "A07",
+  "pauta_nota": "Alerta explicado em Reel de mapa: aviso amarelo de tempestade do Inmet (56666) para SC em 11/12. Primeiro Reel de mapa, publicado na hora a pedido do Jordano em 11/12.",
+  "formato": "alerta",
+  "tipo": "reel",
+  "horario": "11:10",
+  "protocolo": "030",
+  "gancho_tipo": "comunicado",
+  "hipotetico": false,
+  "slides": [],
+  "reel": {
+    "avisos_inmet": [
+      "56666"
+    ],
+    "ufs": [
+      "SC"
+    ],
+    "cenas": [
+      {
+        "tela": "Aviso **amarelo** em SC hoje. O que ele quer dizer.",
+        "fala": "O Inmet colocou Santa Catarina em aviso amarelo de tempestade hoje. Amarelo é o nível mais baixo: perigo potencial.",
+        "visual": "mapa"
+      },
+      {
+        "tela": "Chuva até **50 mm** no dia, vento de 40 a 60 km/h",
+        "fala": "A previsão é de chuva de até 50 milímetros no dia, vento de 40 a 60 quilômetros por hora e chance de granizo.",
+        "visual": "mapa"
+      },
+      {
+        "tela": "O que fazer hoje",
+        "fala": "Na rajada, não fique embaixo de árvore. Carro longe de torre e placa. Tire da tomada o que não precisa.",
+        "visual": "ficha",
+        "titulo": "Durante a tempestade",
+        "itens": [
+          "Na rajada, longe de árvore",
+          "Carro longe de torre e placa",
+          "Aparelho fora da tomada"
+        ]
+      }
+    ],
+    "cta": "Siga para receber o próximo protocolo."
+  },
+  "legenda": "Aviso amarelo de tempestade do Inmet para Santa Catarina nesta sexta, até 23h59. Amarelo é perigo potencial, o nível mais baixo: chuva forte, vento e chance de granizo.\n\nFontes: Inmet, aviso 56666 (alertas2.inmet.gov.br/56666).\n\nEm emergência real, siga a Defesa Civil da sua cidade.",
+  "fontes": [
+    {
+      "orgao": "Inmet",
+      "url": "https://alertas2.inmet.gov.br/56666",
+      "conferencia": "pagina_oficial",
+      "afirmacao": "Aviso 56666, Tempestade, Perigo Potencial, 11/12 00h01 a 23h59: chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h) e queda de granizo; não se abrigar debaixo de árvores, não estacionar perto de torres e placas, evitar aparelhos ligados à tomada.",
+      "numeros": [
+        "50",
+        "40",
+        "60"
+      ],
+      "consultado_em": "2026-12-11"
+    }
+  ],
+  "portao": {
+    "ideia_nova": true,
+    "formato_diferente_do_ultimo": true,
+    "gancho_diferente_dos_2_ultimos": true,
+    "concreto_ate_lamina_2": true,
+    "especifico_do_tema": true,
+    "numeros_com_fonte": true,
+    "sem_ficcao_como_fato": true,
+    "assinaria_com_meu_nome": true
+  },
+  "roteiro_reel": "roteiro.md",
+  "rotacao_excecao": "em 11/12 Jordano pediu para publicar na hora o primeiro Reel de mapa, mesmo depois do alerta de 10/12"
+}

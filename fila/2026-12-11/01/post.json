@@ -103,7 +103,7 @@
    "layout": "fechamento",
    "titulo": "No apagão longo, a geladeira tem prazo.",
    "texto": "Este foi um cenário hipotético. Os **prazos** são reais.",
-   "cta": "Siga para receber o Protocolo 030."
+   "cta": "Siga para receber o Protocolo 031."
   }
  ],
  "legenda": "Cenário hipotético: a energia cai e não volta por 7 dias. O que acontece com a comida da geladeira?\n\nCom a porta fechada, a geladeira segura o frio por até 4 horas. O freezer, de 24 a 48 horas, conforme o órgão e o quanto ele está cheio.\n\nA ordem: geladeira primeiro, freezer depois, despensa por último. Na dúvida, jogue fora.\n\nConteúdo educativo, não substitui atendimento. Passou mal, procure atendimento ou ligue 192.\n\nFontes: Centro de Vigilância Epidemiológica de São Paulo, folder Falta de energia (geladeira até 4 horas e freezer cerca de 24 horas com a porta fechada; descartar carne, frango, peixe e ovo acima de 5 °C por mais de 2 horas; cozinhar na hora o congelado que ainda tem gelo; aparência e cheiro não garantem nada); CDC, centro de controle de doenças dos EUA (geladeira 4 horas, freezer cheio 48 horas e pela metade 24 horas; recipientes de água congelados ajudam; nunca provar para testar; na dúvida, jogar fora).\n\nEm emergência real, siga a Defesa Civil da sua cidade.\n\n#apagao #faltadeenergia #preparacao #defesacivil #protocolozero",
@@ -151,7 +151,7 @@
   "3": "três decisões do roteiro, contagem interna",
   "1": "contagem interna das decisões (Decisão 1 de 3)",
   "0": "Hora 0, início do cenário",
-  "030": "número do próximo protocolo, carimbo da série"
+  "031": "número do próximo protocolo, carimbo da série"
  },
  "portao": {
   "ideia_nova": true,

@@ -17,5 +17,5 @@ E deixe pronto hoje: garrafas de água congeladas no freezer ajudam a segurar o 
 Passou mal depois de comer? Procure atendimento ou ligue 192.
 
 FECHO: Protocolo arquivado. Sua família está um passo à frente.
-CTA: Siga para receber o Protocolo 030.
+CTA: Siga para receber o Protocolo 031.
 LEGENDA: igual à do carrossel.

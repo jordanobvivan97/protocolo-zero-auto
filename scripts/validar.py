@@ -310,7 +310,10 @@ def validar_post(pasta):
     hist = todos_os_posts()
     antes = [x for x in hist if x[2] != pasta and (x[0], x[1]) < (pasta.parent.name, p["horario"])]
     if antes and antes[-1][3].get("formato") == p["formato"]:
-        erros.append(f"formato igual ao do post anterior ({p['formato']}): a Fundação pede rotação")
+        if p.get("rotacao_excecao"):
+            avisos.append(f"formato repetido ({p['formato']}) liberado por Jordano: {p['rotacao_excecao']}")
+        else:
+            erros.append(f"formato igual ao do post anterior ({p['formato']}): a Fundação pede rotação")
     ganchos = [x[3].get("gancho_tipo") for x in antes[-2:]]
     if p["gancho_tipo"] in ganchos:
         erros.append(f"tipo de gancho '{p['gancho_tipo']}' repetido nos 2 últimos posts")
