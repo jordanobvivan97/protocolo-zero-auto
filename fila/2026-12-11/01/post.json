@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-11-01",
+ "pauta_id": "Z17",
+ "formato": "cenario",
+ "tipo": "carrossel",
+ "horario": "19:40",
+ "protocolo": "029",
+ "gancho_tipo": "cenario",
+ "hipotetico": true,
+ "slides": [
+  {
+   "layout": "capa",
+   "titulo": "E se a energia **caísse** por 7 dias?",
+   "subtitulo": "A geladeira vira um relógio. Saber o prazo de cada parte evita comida estragada."
+  },
+  {
+   "layout": "texto",
+   "etiqueta": "Hora 0",
+   "contador": "Porta fechada",
+   "titulo": "O primeiro prazo é de 4 horas",
+   "texto": "Com a porta fechada o tempo todo, a geladeira segura o frio por até **4 horas**.\n\nDepois disso, o que está nela começa a sair da faixa segura. O freezer aguenta mais."
+  },
+  {
+   "layout": "tabela",
+   "etiqueta": "Cada órgão diz um prazo",
+   "titulo": "Quanto o frio dura sem energia",
+   "colunas": [
+    "Aparelho",
+    "Vigilância SP",
+    "CDC (EUA)"
+   ],
+   "larguras": [
+    2.5,
+    1,
+    0.9
+   ],
+   "colunas_destaque": [
+    1
+   ],
+   "linhas": [
+    [
+     "Geladeira",
+     "4 h",
+     "4 h"
+    ],
+    [
+     "Freezer cheio",
+     "24 h",
+     "48 h"
+    ],
+    [
+     "Freezer pela metade",
+     "24 h",
+     "24 h"
+    ]
+   ],
+   "nota": "Sempre com a porta fechada. A Vigilância de SP não separa freezer cheio de vazio: use 24 h como piso."
+  },
+  {
+   "layout": "ficha",
+   "etiqueta": "Decisão 1 de 3",
+   "titulo": "Comer na ordem certa",
+   "itens": [
+    "Primeiro, o que está na geladeira.",
+    "Depois, o que ainda tem gelo no freezer, cozido na hora e bem cozido.",
+    "Por último, a despensa: enlatados e secos.",
+    "Abra a porta o menos possível."
+   ],
+   "marcados": [
+    0
+   ]
+  },
+  {
+   "layout": "ficha",
+   "etiqueta": "Decisão 2 de 3",
+   "titulo": "O que vai para o lixo",
+   "itens": [
+    "Carne, frango, peixe e ovo acima de 5 °C por mais de 2 horas.",
+    "Comida com cheiro, cor ou textura estranhos.",
+    "Nunca prove para testar.",
+    "Na dúvida, jogue fora."
+   ],
+   "marcados": [
+    3
+   ],
+   "nota": "Aparência e cheiro não garantem que a comida está boa."
+  },
+  {
+   "layout": "ficha",
+   "etiqueta": "Decisão 3 de 3",
+   "titulo": "Deixe pronto hoje",
+   "itens": [
+    "Garrafas de água congeladas no freezer ajudam a segurar o frio.",
+    "Freezer cheio segura o frio por mais tempo.",
+    "Comida que não precisa de geladeira no kit.",
+    "Passou mal depois de comer? Procure atendimento ou ligue 192."
+   ],
+   "marcados": [
+    0
+   ]
+  },
+  {
+   "layout": "fechamento",
+   "titulo": "No apagão longo, a geladeira tem prazo.",
+   "texto": "Este foi um cenário hipotético. Os **prazos** são reais.",
+   "cta": "Siga para receber o Protocolo 030."
+  }
+ ],
+ "legenda": "Cenário hipotético: a energia cai e não volta por 7 dias. O que acontece com a comida da geladeira?\n\nCom a porta fechada, a geladeira segura o frio por até 4 horas. O freezer, de 24 a 48 horas, conforme o órgão e o quanto ele está cheio.\n\nA ordem: geladeira primeiro, freezer depois, despensa por último. Na dúvida, jogue fora.\n\nConteúdo educativo, não substitui atendimento. Passou mal, procure atendimento ou ligue 192.\n\nFontes: Centro de Vigilância Epidemiológica de São Paulo, folder Falta de energia (geladeira até 4 horas e freezer cerca de 24 horas com a porta fechada; descartar carne, frango, peixe e ovo acima de 5 °C por mais de 2 horas; cozinhar na hora o congelado que ainda tem gelo; aparência e cheiro não garantem nada); CDC, centro de controle de doenças dos EUA (geladeira 4 horas, freezer cheio 48 horas e pela metade 24 horas; recipientes de água congelados ajudam; nunca provar para testar; na dúvida, jogar fora).\n\nEm emergência real, siga a Defesa Civil da sua cidade.\n\n#apagao #faltadeenergia #preparacao #defesacivil #protocolozero",
+ "fontes": [
+  {
+   "orgao": "Centro de Vigilância Epidemiológica de São Paulo (Secretaria da Saúde de SP)",
+   "url": "https://www.saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/doencas-transmitidas-por-agua-e-alimentos/folder/energia_folder.pdf",
+   "conferencia": "pagina_oficial",
+   "afirmacao": "Folder Falta de energia: a geladeira conserva frio por até 4 horas se mantida fechada; o freezer conserva a temperatura por aproximadamente 24 horas com a porta fechada; jogar fora carne, frango, peixe e ovo que tenham ficado acima de 5 °C por mais de 2 horas; congelados que ainda têm pedaços de gelo devem ser cozidos imediatamente; não confiar no aspecto e no cheiro; blocos de gelo ajudam a conservar a temperatura da geladeira.",
+   "numeros": [
+    "4",
+    "24",
+    "5",
+    "2"
+   ],
+   "consultado_em": "2026-12-10"
+  },
+  {
+   "orgao": "CDC, centro de controle de doenças dos EUA",
+   "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+   "conferencia": "pagina_oficial",
+   "afirmacao": "Keep Food Safe After a Disaster or Emergency (revisado em 24/11/2025): com as portas fechadas, comida segura por até 4 horas na geladeira, 48 horas no freezer cheio e 24 horas no freezer pela metade; congelar recipientes de água ajuda a manter o frio; descartar perecíveis (carne, peixe, ovos, leite, sobras) após 4 horas sem energia ou sem fonte de frio; nunca provar a comida para saber se está segura; na dúvida, jogar fora; descartar comida com cheiro, cor ou textura estranhos.",
+   "numeros": [
+    "4",
+    "48",
+    "24"
+   ],
+   "consultado_em": "2026-12-10"
+  },
+  {
+   "orgao": "CDC, centro de controle de doenças dos EUA",
+   "url": "https://www.cdc.gov/disasters/psa/discarding_food_after_power_outage.html",
+   "conferencia": "pagina_oficial",
+   "afirmacao": "Discarding Food After a Power Outage: portas fechadas; geladeira até 4 horas, freezer cheio 48 horas, pela metade 24 horas; após 4 horas sem energia, descartar carne, peixe, ovos, leite e sobras refrigerados; nunca provar; na dúvida, jogar fora.",
+   "numeros": [
+    "4",
+    "48",
+    "24"
+   ],
+   "consultado_em": "2026-12-10"
+  }
+ ],
+ "numeros_proprios": {
+  "7": "duração do apagão no cenário hipotético da pauta Z17, premissa de ficção rotulada",
+  "3": "três decisões do roteiro, contagem interna",
+  "1": "contagem interna das decisões (Decisão 1 de 3)",
+  "0": "Hora 0, início do cenário",
+  "030": "número do próximo protocolo, carimbo da série"
+ },
+ "portao": {
+  "ideia_nova": true,
+  "formato_diferente_do_ultimo": true,
+  "gancho_diferente_dos_2_ultimos": true,
+  "concreto_ate_lamina_2": true,
+  "especifico_do_tema": true,
+  "numeros_com_fonte": true,
+  "sem_ficcao_como_fato": true,
+  "assinaria_com_meu_nome": true
+ },
+ "roteiro_reel": "roteiro.md"
+}
