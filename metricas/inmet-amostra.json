@@ -1,0 +1,202 @@
+{
+  "ativos": {
+    "status": 200,
+    "tipo": "application/json; charset=utf-8",
+    "json": {
+      "hoje": [
+        {
+          "id": 56666,
+          "id_aviso": 28865,
+          "id_sequencia": 1,
+          "id_condicao_severa": 38,
+          "id_icone": 152,
+          "id_usuario": 108,
+          "codigo": "urn:oid:2.49.0.0.76.0.2026.28865.1",
+          "referencia": null,
+          "data_inicio": "2026-12-11T00:00:00.000Z",
+          "hora_inicio": "00:01",
+          "data_fim": "2026-12-11T00:00:00.000Z",
+          "hora_fim": "23:59",
+          "poligono": "{\"type\":\"Polygon\",\"coordinates\":[[[-57.512207,-30.221771],[-57.255859,-30.274484],[-57.122803,-30.067299],[-56.951904,-30.07258],[-56.787109,-30.07258],[-56.628418,-30.215057],[-54.772949,-30.45206],[-52.960205,-30.394179],[-50.86914,-30.172037],[-50.332031,-30.119268],[-50.112304,-29.886753],[-50.112304,-29.886753],[-49.709472,-29.377564],[-49.184569,-28.929924],[-48.842772,-28.673256],[-48.330077,-28.082687],[-48.269042,-27.141864],[-48.427733,-26.553876],[-48.354491,-25.984799],[-48.208007,-25.666225],[-47.707519,-25.059694],[-47.036131,-24.59449],[-46.132812,-24.216625],[-45.43701,-23.9826... (2582 chars)",
+          "municipios": "Abadia dos Dourados - MG (3100104),Abaeté - MG (3100203),Abatiá - PR (4100103),Abdon Batista - SC (4200051),Abelardo Luz - SC (4200101),Abre Campo - MG (3100302),Acaiaca - MG (3100401),Acreúna - GO (5200134),Açucena - MG (3100500),Adamantina - SP (3500105),Adolfo - SP (3500204),Adrianópolis - PR (4100202),Afonso Cláudio - ES (3200102),Agrolândia - SC (4200200),Agronômica - SC (4200309),Água Clara - MS (5000203),Água Comprida - MG (3100708),Água Doce - SC (4200408),Aguaí - SP (3500303),Água Limpa - GO (5200209),Aguanil - MG (3100807),Água Santa - RS (4300059),Águas da Prata - SP (3500402),Águas... (74027 chars)",
+          "microrregioes": "Patrocínio,Três Marias,Cornélio Procópio,Curitibanos,Xanxerê,Manhuaçu,Ponte Nova,Vale do Rio dos Bois,Ipatinga,Adamantina,São José do Rio Preto,Cerro Azul,Afonso Cláudio,Ituporanga,Rio do Sul,Três Lagoas,Uberaba,Joaçaba,Pirassununga,Meia Ponte,Campo Belo,Passo Fundo,São João da Boa Vista,Chapecó,Amparo,Avaré,Piracicaba,Tabuleiro,Restinga Seca,Bauru,Rio Negro,Nova Venécia,Aimorés,Andrelândia,Ijuí,São Lourenço,Itapetininga,Poços de Caldas,Alto Taquari,Santa Rosa,Alegre,Campanha Ocidental,Cataguases,Alfenas,Guarapari,Presidente Prudente,Barbacena,Curitiba,Carazinho,Governador Valadares,Frederico ... (2865 chars)",
+          "mesorregioes": "Triângulo Mineiro/Alto Paranaíba,Central Mineira,Norte Pioneiro Paranaense,Serrana,Oeste Catarinense,Zona da Mata,Sul Goiano,Vale do Rio Doce,Presidente Prudente,São José do Rio Preto,Metropolitana de Curitiba,Central Espírito-santense,Vale do Itajaí,Leste de Mato Grosso do Sul,Campinas,Oeste de Minas,Noroeste Rio-grandense,Bauru,Piracicaba,Grande Florianópolis,Centro Ocidental Rio-grandense,Noroeste Espírito-santense,Sul/Sudoeste de Minas,Itapetininga,Centro Norte de Mato Grosso do Sul,Sul Espírito-santense,Sudoeste Rio-grandense,Campo das Vertentes,Centro Ocidental Paranaense,Ribeirão Preto,... (1289 chars)",
+          "estados": "Minas Gerais,Paraná,Santa Catarina,Goiás,São Paulo,Espírito Santo,Mato Grosso do Sul,Rio Grande do Sul,Mato Grosso,Rio de Janeiro",
+          "regioes": "Sudeste,Sul,Centro-Oeste",
+          "geocodes": "3100104,3100203,4100103,4200051,4200101,3100302,3100401,5200134,3100500,3500105,3500204,4100202,3200102,4200200,4200309,5000203,3100708,4200408,3500303,5200209,3100807,4300059,3500402,4200507,3500501,3500550,3500600,4200556,4200606,4300109,3500709,4100301,3200136,3101102,3101201,4300208,3101300,3500758,3101409,5000252,4300307,3200201,4300406,4300455,3101508,3101607,3200300,3500808,3101631,4200705,4100400,4300471,5200506,3101805,4300505,3101904,3500907,4100459,3102001,3501004,4300554,3501103,5100300,4200754,3102050,4300570,3153509,4100509,4128625,4100608,4100707,3102100,3200359,5100607,3501152,... (21575 chars)",
+          "alterado": false,
+          "encerrado": false,
+          "created_at": "2026-12-10T00:00:00.000Z",
+          "updated_at": "2026-12-10T00:00:00.000Z",
+          "inicio": "2026-12-11 00:01",
+          "fim": "2026-12-11 23:59",
+          "icone": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAA2CAYAAACvHjsIAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA3hpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNS1jMDIxIDc5LjE1NTc3MiwgMjAxNC8wMS8xMy0xOTo0NDowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYm... (4382 chars)",
+          "descricao": "Tempestade",
+          "aviso_cor": "#FFFE00",
+          "id_severidade": 6,
+          "severidade": "Perigo Potencial",
+          "riscos": [
+            "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+          ],
+          "instrucoes": [
+            "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
+            "Evite usar aparelhos eletrônicos ligados à tomada. ",
+            "... +1"
+          ]
+        },
+        {
+          "id": 56673,
+          "id_aviso": 28871,
+          "id_sequencia": 1,
+          "id_condicao_severa": 22,
+          "id_icone": 149,
+          "id_usuario": 110,
+          "codigo": "urn:oid:2.49.0.0.76.0.2026.28871.1",
+          "referencia": null,
+          "data_inicio": "2026-12-11T00:00:00.000Z",
+          "hora_inicio": "08:40",
+          "data_fim": "2026-12-11T00:00:00.000Z",
+          "hora_fim": "23:59",
+          "poligono": "{\"type\":\"Polygon\",\"coordinates\":[[[-60.996094,-3.951941],[-57.700195,-4.127285],[-55.458984,-4.82826],[-54.228516,-5.878332],[-53.745117,-7.928675],[-53.613281,-9.882275],[-53.964844,-12.21118],[-55.107422,-13.239945],[-56.953125,-13.624633],[-60.073242,-12.297068],[-62.841797,-10.703792],[-64.335938,-9.665738],[-65.126953,-8.05923],[-64.555664,-6.184246],[-63.632813,-4.740675],[-61.918945,-4.083453],[-60.996094,-3.951941]]]}",
+          "municipios": "Alta Floresta - MT (5100250),Altamira - PA (1500602),Alto Paraíso - RO (1100403),Alvorada D'Oeste - RO (1100346),Anori - AM (1300102),Apiacás - MT (5100805),Apuí - AM (1300144),Aripuanã - MT (5101407),Ariquemes - RO (1100023),Autazes - AM (1300300),Beruri - AM (1300631),Borba - AM (1300805),Brasnorte - MT (5101902),Buritis - RO (1100452),Cacaulândia - RO (1100601),Cacoal - RO (1100049),Campo Novo do Parecis - MT (5102637),Campos de Júlio - MT (5102686),Candeias do Jamari - RO (1100809),Canutama - AM (1300904),Careiro - AM (1301100),Carlinda - MT (5102793),Castanheira - MT (5102850),Cláudia - M... (2701 chars)",
+          "microrregioes": "Alta Floresta,Altamira,Ariquemes,Alvorada D'Oeste,Coari,Madeira,Aripuanã,Manaus,Porto Velho,Cacoal,Parecis,Purus,Sinop,Colíder,Ji-Paraná,Alto Teles Pires,Itaituba,Arinos,Parintins,Itacoatiara,Paranatinga,Vilhena",
+          "mesorregioes": "Norte Mato-grossense,Sudoeste Paraense,Leste Rondoniense,Centro Amazonense,Sul Amazonense,Madeira-Guaporé",
+          "estados": "Mato Grosso,Pará,Rondônia,Amazonas",
+          "regioes": "Centro-Oeste,Norte",
+          "geocodes": "5100250,1500602,1100403,1100346,1300102,5100805,1300144,5101407,1100023,1300300,1300631,1300805,5101902,1100452,1100601,1100049,5102637,5102686,1100809,1300904,1301100,5102793,5102850,5103056,1301209,1301308,5103205,5103254,5103304,5103379,1100940,1100098,5103700,1101005,5104104,1301704,5104526,1503606,5104542,1101104,5104559,1503754,1100114,1100122,5105101,5105150,5105176,1302405,5105259,1100130,1302553,1302702,5105580,5105606,1302900,1101203,1101401,5106158,5106216,5108808,5108907,5108956,5106224,1303106,5106190,5106240,1101435,1303304,5106273,5106265,1505031,1100155,5106299,5106307,5106422,... (799 chars)",
+          "alterado": false,
+          "encerrado": false,
+          "created_at": "2026-12-11T00:00:00.000Z",
+          "updated_at": "2026-12-11T00:00:00.000Z",
+          "inicio": "2026-12-11 08:40",
+          "fim": "2026-12-11 23:59",
+          "icone": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACMAAAA1CAYAAADLVlLfAAAKN2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAeJydlndUU9kWh8+9N71QkhCKlNBraFICSA29SJEuKjEJEErAkAAiNkRUcERRkaYIMijggKNDkbEiioUBUbHrBBlE1HFwFBuWSWStGd+8ee/Nm98f935rn73P3Wfvfda6AJD8gwXCTFgJgAyhWBTh58WIjYtnYAcBDPAAA2wA4HCzs0IW+EYCmQJ82IxsmRP4F726DiD5+yrTP4zBAP+flLlZIjEAUJiM5/L42VwZF8k4PVecJbdPyZi2NE3OMErOIlmCMlaTc/IsW3z2mWUPOfMyhDwZy3PO4mXw5Nwn4405Er6MkWAZF+cI+LkyviZjg3RJhkDGb+SxGXxONgAoktwu5nNTZGwtY5IoMoIt43kA4EjJX/DSL1jMzxPLD8XOzFouEiSniBkmXFOGjZMTi+HPz03ni8XMMA43jSPiMdiZGVkc4XIAZs/8WRR5bRmyIjvYODk4MG0tbb4o1H9d/JuS93aWXoR/7hlEH/jD9ld+mQ0AsK... (6150 chars)",
+          "descricao": "Acumulado de Chuva",
+          "aviso_cor": "#FFFE00",
+          "id_severidade": 6,
+          "severidade": "Perigo Potencial",
+          "riscos": [
+            "Chuva entre 20 a 30 mm/h ou até 50 mm/dia. Baixo risco de alagamentos e pequenos deslizamentos, em cidades com tais áreas de risco."
+          ],
+          "instrucoes": [
+            "Evite enfrentar o mau tempo. ",
+            "Observe alteração nas encostas. ",
+            "... +2"
+          ]
+        },
+        "... +3"
+      ],
+      "futuro": [
+        {
+          "id": 56663,
+          "id_aviso": 28863,
+          "id_sequencia": 1,
+          "id_condicao_severa": 45,
+          "id_icone": 124,
+          "id_usuario": 100,
+          "codigo": "urn:oid:2.49.0.0.76.0.2026.28863.1",
+          "referencia": null,
+          "data_inicio": "2026-12-09T00:00:00.000Z",
+          "hora_inicio": "10:55",
+          "data_fim": "2026-12-14T00:00:00.000Z",
+          "hora_fim": "23:59",
+          "poligono": "{\"type\":\"Polygon\",\"coordinates\":[[[-45.241699,-10.314919],[-46.142578,-10.595821],[-46.538086,-11.070603],[-46.362305,-11.523088],[-46.296387,-12.747516],[-46.318359,-13.603278],[-46.186523,-14.647368],[-46.010742,-15.30538],[-45.109863,-15.45368],[-43.813477,-15.411319],[-42.84668,-15.050906],[-41.748047,-13.966054],[-41.550293,-13.304103],[-41.352539,-12.704651],[-41.396484,-11.953349],[-41.748047,-11.005904],[-42.143555,-10.552622],[-42.714844,-10.293301],[-43.198242,-10.271681],[-44.824219,-10.271681],[-45.241699,-10.314919]]]}",
+          "municipios": "Abaíra - BA (2900108),América Dourada - BA (2901155),Andaraí - BA (2901304),Angical - BA (2901403),Aurora do Tocantins - TO (1702703),Avelino Lopes - PI (2201101),Baianópolis - BA (2902500),Barra - BA (2902708),Barra do Mendes - BA (2903003),Barreiras - BA (2903201),Barro Alto - BA (2903235),Bom Jesus da Lapa - BA (2903904),Boninal - BA (2904001),Bonito - BA (2904050),Bonito de Minas - MG (3108255),Boquira - BA (2904100),Botuporã - BA (2904209),Brejolândia - BA (2904407),Brotas de Macaúbas - BA (2904506),Brumado - BA (2904605),Buritinópolis - GO (5203962),Buritirama - BA (2904753),Caculé - BA ... (3984 chars)",
+          "microrregioes": "Seabra,Irecê,Cotegipe,Dianópolis,Chapadas do Extremo Sul Piauiense,Barreiras,Barra,Bom Jesus da Lapa,Januária,Boquira,Brumado,Vão do Paranã,Guanambi,Chapada dos Veadeiros,Santa Maria da Vitória,Livramento do Brumado,Janaúba,Unaí,Jalapão,Jacobina,Juazeiro,Montes Claros",
+          "mesorregioes": "Centro Sul Baiano,Centro Norte Baiano,Extremo Oeste Baiano,Oriental do Tocantins,Sudoeste Piauiense,Vale São-Franciscano da Bahia,Norte de Minas,Leste Goiano,Norte Goiano,Noroeste de Minas",
+          "estados": "Bahia,Tocantins,Piauí,Minas Gerais,Goiás",
+          "regioes": "Nordeste,Norte,Sudeste,Centro-Oeste",
+          "geocodes": "2900108,2901155,2901304,2901403,1702703,2201101,2902500,2902708,2903003,2903201,2903235,2903904,2904001,2904050,3108255,2904100,2904209,2904407,2904506,2904605,5203962,2904753,2905008,2905206,2905305,5204904,2906105,2906204,2906600,2907103,2907400,2907558,2907608,3116159,2908101,3117836,2909109,2202901,2909307,2909406,2203008,2909703,2203206,5206701,1707009,2910107,2900504,3124302,2910776,2911105,3126208,3127339,2911303,2911709,5209408,2912004,2912202,2912400,2912509,2913002,2913101,2913200,2913408,2914109,2914406,2914604,3132107,2915353,2917334,2917359,3135050,3135209,2918357,2205524,2918506,... (1175 chars)",
+          "alterado": false,
+          "encerrado": false,
+          "created_at": "2026-12-09T00:00:00.000Z",
+          "updated_at": "2026-12-09T00:00:00.000Z",
+          "inicio": "2026-12-09 10:55",
+          "fim": "2026-12-14 23:59",
+          "icone": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAzCAYAAAD/06q7AAAKN2lDQ1BzUkdCIElFQzYxOTY2LTIuMQAAeJydlndUU9kWh8+9N71QkhCKlNBraFICSA29SJEuKjEJEErAkAAiNkRUcERRkaYIMijggKNDkbEiioUBUbHrBBlE1HFwFBuWSWStGd+8ee/Nm98f935rn73P3Wfvfda6AJD8gwXCTFgJgAyhWBTh58WIjYtnYAcBDPAAA2wA4HCzs0IW+EYCmQJ82IxsmRP4F726DiD5+yrTP4zBAP+flLlZIjEAUJiM5/L42VwZF8k4PVecJbdPyZi2NE3OMErOIlmCMlaTc/IsW3z2mWUPOfMyhDwZy3PO4mXw5Nwn4405Er6MkWAZF+cI+LkyviZjg3RJhkDGb+SxGXxONgAoktwu5nNTZGwtY5IoMoIt43kA4EjJX/DSL1jMzxPLD8XOzFouEiSniBkmXFOGjZMTi+HPz03ni8XMMA43jSPiMdiZGVkc4XIAZs/8WRR5bRmyIjvYODk4MG0tbb4o1H9d/JuS93aWXoR/7hlEH/jD9ld+mQ0AsK... (5554 chars)",
+          "descricao": "Onda de Calor",
+          "aviso_cor": "#F80703",
+          "id_severidade": 8,
+          "severidade": "Grande Perigo",
+          "riscos": [
+            "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias. "
+          ],
+          "instrucoes": [
+            "Contate a Defesa Civil (telefone: 199)."
+          ]
+        },
+        {
+          "id": 56671,
+          "id_aviso": 28869,
+          "id_sequencia": 1,
+          "id_condicao_severa": 38,
+          "id_icone": 153,
+          "id_usuario": 108,
+          "codigo": "urn:oid:2.49.0.0.76.0.2026.28869.1",
+          "referencia": null,
+          "data_inicio": "2026-12-13T00:00:00.000Z",
+          "hora_inicio": "00:01",
+          "data_fim": "2026-12-13T00:00:00.000Z",
+          "hora_fim": "23:59",
+          "poligono": "{\"type\":\"Polygon\",\"coordinates\":[[[-55.499267,-23.237632],[-53.692626,-22.900785],[-53.179931,-23.091768],[-52.69165,-23.819489],[-52.325439,-24.432087],[-51.800536,-26.054712],[-50.946044,-27.881952],[-50.360107,-29.985899],[-50.189209,-30.407824],[-50.677489,-31.152259],[-51.336669,-31.704188],[-51.947021,-32.170245],[-52.301025,-32.510513],[-52.703857,-33.360653],[-53.14331,-33.676071],[-53.338622,-33.665915],[-53.411865,-33.513418],[-53.338622,-33.074774],[-53.057861,-32.8495],[-52.996826,-32.572244],[-53.228759,-32.561957],[-53.497314,-32.386928],[-53.692626,-32.087563],[-53.80249,-31.932... (1658 chars)",
+          "municipios": "Abdon Batista - SC (4200051),Abelardo Luz - SC (4200101),Aceguá - RS (4300034),Água Doce - SC (4200408),Água Santa - RS (4300059),Águas de Chapecó - SC (4200507),Águas Frias - SC (4200556),Agudo - RS (4300109),Ajuricaba - RS (4300208),Alecrim - RS (4300307),Alegrete - RS (4300406),Alegria - RS (4300455),Almirante Tamandaré do Sul - RS (4300471),Alpestre - RS (4300505),Altamira do Paraná - PR (4100459),Alto Alegre - RS (4300554),Alto Bela Vista - SC (4200754),Alto Feliz - RS (4300570),Altônia - PR (4100509),Alto Paraíso - PR (4128625),Alto Piquiri - PR (4100707),Alvorada - RS (4300604),Amambai ... (21396 chars)",
+          "microrregioes": "Curitibanos,Xanxerê,Campanha Meridional,Joaçaba,Passo Fundo,Chapecó,Restinga Seca,Ijuí,Santa Rosa,Campanha Ocidental,Carazinho,Frederico Westphalen,Goioerê,Cruz Alta,Concórdia,Montenegro,Umuarama,Porto Alegre,Dourados,Serras de Sudeste,Capanema,Cascavel,São Miguel do Oeste,Guaporé,Campos de Lages,Caxias do Sul,Camaquã,Campo Mourão,Erechim,Lajeado-Estrela,Pelotas,São Jerônimo,Santa Cruz do Sul,Jaguarão,Toledo,Osório,Francisco Beltrão,Sananduva,Três Passos,Soledade,União da Vitória,Vacaria,Pato Branco,Santo Ângelo,Santa Maria,Cachoeira do Sul,Cerro Largo,Guarapuava,Gramado-Canela,Santiago,Foz do... (711 chars)",
+          "mesorregioes": "Serrana,Oeste Catarinense,Sudoeste Rio-grandense,Noroeste Rio-grandense,Centro Ocidental Rio-grandense,Centro Ocidental Paranaense,Metropolitana de Porto Alegre,Noroeste Paranaense,Sudoeste de Mato Grosso do Sul,Sudeste Rio-grandense,Sudoeste Paranaense,Oeste Paranaense,Nordeste Rio-grandense,Centro Oriental Rio-grandense,Sudeste Paranaense,Centro-Sul Paranaense,Leste de Mato Grosso do Sul",
+          "estados": "Santa Catarina,Rio Grande do Sul,Paraná,Mato Grosso do Sul",
+          "regioes": "Sul,Centro-Oeste",
+          "geocodes": "4200051,4200101,4300034,4200408,4300059,4200507,4200556,4300109,4300208,4300307,4300406,4300455,4300471,4300505,4100459,4300554,4200754,4300570,4100509,4128625,4100707,4300604,5000609,4300638,4300646,4101002,4101051,4200804,4300661,4201000,4300703,4300802,4201273,4300851,4300877,4101705,4300901,4301008,4301073,4301107,4301206,4301305,4201604,4201653,4301404,4102000,4301503,4301552,4301602,4301636,4202081,4301651,4301701,4301750,4202099,4102604,4301800,4301859,4301875,4301909,4301925,4301958,4302006,4102752,4202156,4302055,4302105,4102901,4103008,4103024,4103057,4302154,4302204,4302220,4302238,... (6151 chars)",
+          "alterado": false,
+          "encerrado": false,
+          "created_at": "2026-12-10T00:00:00.000Z",
+          "updated_at": "2026-12-10T00:00:00.000Z",
+          "inicio": "2026-12-13 00:01",
+          "fim": "2026-12-13 23:59",
+          "icone": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAA2CAYAAACvHjsIAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA3hpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNS1jMDIxIDc5LjE1NTc3MiwgMjAxNC8wMS8xMy0xOTo0NDowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYm... (4310 chars)",
+          "descricao": "Tempestade",
+          "aviso_cor": "#F96602",
+          "id_severidade": 7,
+          "severidade": "Perigo",
+          "riscos": [
+            "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos."
+          ],
+          "instrucoes": [
+            "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
+            "Se possível, desligue aparelhos elétricos e quadro geral de energia. ",
+            "... +1"
+          ]
+        },
+        "... +6"
+      ]
+    }
+  },
+  "por_id": {
+    "status": 200,
+    "tipo": "application/json; charset=utf-8",
+    "json": {
+      "id_condicao_severa": 38,
+      "data_inicio": "2026-12-11T00:00:00.000Z",
+      "data_fim": "2026-12-11T00:00:00.000Z",
+      "hora_inicio": "00:01",
+      "hora_fim": "23:59",
+      "poligono": "{\"type\":\"Polygon\",\"coordinates\":[[[-57.512207,-30.221771],[-57.255859,-30.274484],[-57.122803,-30.067299],[-56.951904,-30.07258],[-56.787109,-30.07258],[-56.628418,-30.215057],[-54.772949,-30.45206],[-52.960205,-30.394179],[-50.86914,-30.172037],[-50.332031,-30.119268],[-50.112304,-29.886753],[-50.112304,-29.886753],[-49.709472,-29.377564],[-49.184569,-28.929924],[-48.842772,-28.673256],[-48.330077,-28.082687],[-48.269042,-27.141864],[-48.427733,-26.553876],[-48.354491,-25.984799],[-48.208007,-25.666225],[-47.707519,-25.059694],[-47.036131,-24.59449],[-46.132812,-24.216625],[-45.43701,-23.9826... (2582 chars)",
+      "municipios": "Abadia dos Dourados - MG (3100104),Abaeté - MG (3100203),Abatiá - PR (4100103),Abdon Batista - SC (4200051),Abelardo Luz - SC (4200101),Abre Campo - MG (3100302),Acaiaca - MG (3100401),Acreúna - GO (5200134),Açucena - MG (3100500),Adamantina - SP (3500105),Adolfo - SP (3500204),Adrianópolis - PR (4100202),Afonso Cláudio - ES (3200102),Agrolândia - SC (4200200),Agronômica - SC (4200309),Água Clara - MS (5000203),Água Comprida - MG (3100708),Água Doce - SC (4200408),Aguaí - SP (3500303),Água Limpa - GO (5200209),Aguanil - MG (3100807),Água Santa - RS (4300059),Águas da Prata - SP (3500402),Águas... (74027 chars)",
+      "microrregioes": "Patrocínio,Três Marias,Cornélio Procópio,Curitibanos,Xanxerê,Manhuaçu,Ponte Nova,Vale do Rio dos Bois,Ipatinga,Adamantina,São José do Rio Preto,Cerro Azul,Afonso Cláudio,Ituporanga,Rio do Sul,Três Lagoas,Uberaba,Joaçaba,Pirassununga,Meia Ponte,Campo Belo,Passo Fundo,São João da Boa Vista,Chapecó,Amparo,Avaré,Piracicaba,Tabuleiro,Restinga Seca,Bauru,Rio Negro,Nova Venécia,Aimorés,Andrelândia,Ijuí,São Lourenço,Itapetininga,Poços de Caldas,Alto Taquari,Santa Rosa,Alegre,Campanha Ocidental,Cataguases,Alfenas,Guarapari,Presidente Prudente,Barbacena,Curitiba,Carazinho,Governador Valadares,Frederico ... (2865 chars)",
+      "mesorregioes": "Triângulo Mineiro/Alto Paranaíba,Central Mineira,Norte Pioneiro Paranaense,Serrana,Oeste Catarinense,Zona da Mata,Sul Goiano,Vale do Rio Doce,Presidente Prudente,São José do Rio Preto,Metropolitana de Curitiba,Central Espírito-santense,Vale do Itajaí,Leste de Mato Grosso do Sul,Campinas,Oeste de Minas,Noroeste Rio-grandense,Bauru,Piracicaba,Grande Florianópolis,Centro Ocidental Rio-grandense,Noroeste Espírito-santense,Sul/Sudoeste de Minas,Itapetininga,Centro Norte de Mato Grosso do Sul,Sul Espírito-santense,Sudoeste Rio-grandense,Campo das Vertentes,Centro Ocidental Paranaense,Ribeirão Preto,... (1289 chars)",
+      "estados": "Minas Gerais,Paraná,Santa Catarina,Goiás,São Paulo,Espírito Santo,Mato Grosso do Sul,Rio Grande do Sul,Mato Grosso,Rio de Janeiro",
+      "regioes": "Sudeste,Sul,Centro-Oeste",
+      "geocodes": "3100104,3100203,4100103,4200051,4200101,3100302,3100401,5200134,3100500,3500105,3500204,4100202,3200102,4200200,4200309,5000203,3100708,4200408,3500303,5200209,3100807,4300059,3500402,4200507,3500501,3500550,3500600,4200556,4200606,4300109,3500709,4100301,3200136,3101102,3101201,4300208,3101300,3500758,3101409,5000252,4300307,3200201,4300406,4300455,3101508,3101607,3200300,3500808,3101631,4200705,4100400,4300471,5200506,3101805,4300505,3101904,3500907,4100459,3102001,3501004,4300554,3501103,5100300,4200754,3102050,4300570,3153509,4100509,4128625,4100608,4100707,3102100,3200359,5100607,3501152,... (21575 chars)",
+      "descricao": "Tempestade",
+      "aviso_cor": "#FFFE00",
+      "id_severidade": 6,
+      "severidade": "Perigo Potencial",
+      "riscos": [
+        "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+      ],
+      "instrucoes": [
+        "Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ",
+        "Evite usar aparelhos eletrônicos ligados à tomada. ",
+        "... +1"
+      ]
+    }
+  }
+}
