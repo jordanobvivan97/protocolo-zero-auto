@@ -1,0 +1,21 @@
+name: Sondar Inmet (so leitura)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  sondar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python3 scripts/sondar_inmet.py
+      - run: |
+          git config user.name "agente-pz"
+          git config user.email "agente-pz@users.noreply.github.com"
+          git add metricas/inmet-amostra.json
+          git diff --cached --quiet || (git commit -m "Sonda Inmet $(date -u +%F' '%H:%M) UTC" && git pull --rebase origin main && git push)
