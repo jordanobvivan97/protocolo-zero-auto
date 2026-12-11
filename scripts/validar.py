@@ -178,8 +178,8 @@ def validar_post(pasta):
     if p["tipo"] == "reel" and p.get("reel"):
         rs = p["reel"]
         cenas = rs.get("cenas", [])
-        if not 2 <= len(cenas) <= 7:
-            erros.append("reel de mapa precisa de 2 a 7 cenas (o fecho entra sozinho)")
+        if not 2 <= len(cenas) <= 5:
+            erros.append("reel de mapa precisa de 2 a 5 cenas (o fecho entra sozinho)")
         for i, c in enumerate(cenas, 1):
             if not c.get("tela") or not c.get("fala"):
                 erros.append(f"cena {i} do reel sem 'tela' ou sem 'fala'")
@@ -196,8 +196,8 @@ def validar_post(pasta):
         if not rs.get("cta"):
             erros.append("reel de mapa sem 'cta'")
         palavras = sum(len(c.get("fala", "").split()) for c in cenas) + len(rs.get("cta", "").split()) + 9
-        if palavras / 2.6 > 50:
-            erros.append(f"narração longa demais (cerca de {palavras / 2.6:.0f}s): alvo 20 a 35s")
+        if palavras / 2.3 > 45:
+            erros.append(f"narração longa demais (cerca de {palavras / 2.3:.0f}s): alvo 20 a 35s")
         if not any("inmet.gov.br" in f.get("url", "") for f in p["fontes"]):
             erros.append("reel de mapa precisa citar o aviso do Inmet em 'fontes' (alertas2.inmet.gov.br/<id>)")
     if p["tipo"] == "reel":

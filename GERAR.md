@@ -25,7 +25,7 @@ Procure na web (busca padrão; estendida se vier pouco) comunicados das últimas
 Se for relevante e ainda não houver post sobre ele em `fila/` ou `publicados/`:
 1. Abra a fonte primária (site ou perfil oficial). Portal de notícia não basta. Se a fonte primária não abrir, use a matéria como `imprensa_citando_oficial` com `pendencia` dizendo exatamente o que Jordano precisa conferir e onde, e destaque isso no resumo.
 2. Confira a validade do alerta. Se ele já tiver acabado no horário de publicação, não escreva "alerta ativo": ou o post vira "o que esse alerta ensinou" com o período no passado, ou não sai.
-3. O Alerta explicado fura a fila: formato `alerta`, carrossel de 4 a 6 lâminas (o que é, o que não é, o que fazer agora, onde acompanhar) + `roteiro.md` do Reel de 20 a 30s. Horário `07:40` do dia seguinte quando sair do lote noturno; `19:40` do mesmo dia quando sair da vigia do meio-dia. O post que estava previsto para aquele dia é empurrado para o próximo dia do calendário.
+3. O Alerta explicado fura a fila. Quando o alerta é um **aviso do Inmet** que pega PR, SC ou RS, ele sai como **Reel de mapa** (seção 4.1): `formato` `alerta`, `tipo` `reel`, `slides` vazio e o bloco `reel`. O GitHub Actions baixa os avisos na API do Inmet, pinta os municípios no mapa e publica sozinho. Comunicado da Defesa Civil sem aviso do Inmet por trás continua como carrossel de 4 a 6 lâminas (o que é, o que não é, o que fazer agora, onde acompanhar) + `roteiro.md`. Horário `07:40` do dia seguinte quando sair do lote noturno; `19:40` do mesmo dia quando sair da vigia do meio-dia. O post que estava previsto para aquele dia é empurrado para o próximo dia do calendário.
 4. Entregue conforme `modo_aprovacao` (no modo pr, branch `lote-AAAA-MM-DD-alerta`) e avise no resumo final com a palavra ALERTA na primeira linha.
 
 ## 2. Escolher os posts de amanhã (modo lote)
@@ -61,10 +61,39 @@ Voz: grave, calma, ritmo de briefing suave. Informa, não assusta. A persona é 
 - Legenda: 3 a 6 linhas curtas; depois o parágrafo `Fontes:` com cada órgão citado; depois a frase `Em emergência real, siga a Defesa Civil da sua cidade.`; no máximo 5 hashtags. Afiliado: `"afiliado": true` e `#publi` na legenda.
 - Imagem: só a arte do render (ficha, carimbo, tabela). Nunca foto de desastre, nunca imagem gerada apresentada como registro real.
 
-Formato por tipo nesta fase (Reels automáticos ficam para a fase 2):
+Formato por tipo nesta fase:
 - `protocolo` e `calculadora`: carrossel de 6 a 10 lâminas.
-- `cenario`, `alerta` e `saude`: carrossel de 4 a 7 lâminas.
+- `cenario` e `saude`: carrossel de 4 a 7 lâminas.
+- `alerta`: Reel de mapa (4.1) quando há aviso do Inmet no Sul; senão, carrossel de 4 a 7 lâminas.
 - Todo post leva também `roteiro.md` com o Reel equivalente, para Jordano gravar se quiser.
+
+## 4.1 Reel de mapa (Alerta explicado com aviso do Inmet)
+
+Estilo: mapa de dossiê do estado com os municípios do aviso pintados nas cores oficiais do Inmet, frase grande na tela, legenda das cores e rodapé com os números dos avisos e o horário da conferência. Voz sintética grave e calma. Tudo isso o `scripts/reel.py` coloca sozinho; você só escreve o bloco `reel`.
+
+1. Ache os ids dos avisos (o número em `alertas2.inmet.gov.br/<id>`). Abra a página de cada aviso nesta execução e anote evento, severidade, validade e os números dos riscos (chuva em mm, vento em km/h). Se a página não abrir, use a matéria que cita o aviso com `pendencia`, mas o id tem que estar certo: o Actions confere na API e o Reel não sai se o id não existir, se não pegar nenhum município das `ufs` ou se o aviso já tiver acabado no horário do post.
+2. Bloco no post.json:
+```json
+"tipo": "reel",
+"slides": [],
+"reel": {
+  "avisos_inmet": ["56653", "56654"],
+  "ufs": ["SC"],
+  "cenas": [
+    {"tela": "SC hoje: **laranja** no oeste, amarelo no resto.", "fala": "...", "visual": "mapa"},
+    {"tela": "Laranja: vento de **60 a 100** km/h", "fala": "...", "visual": "mapa", "destaque": ["56653"]},
+    {"tela": "O que fazer até a noite", "fala": "...", "visual": "ficha", "titulo": "Antes do vento", "itens": ["...", "...", "..."]}
+  ],
+  "cta": "Siga para receber o Protocolo 031."
+}
+```
+- 2 a 5 cenas (o fecho fixo, o CTA e a frase da Defesa Civil entram sozinhos no fim). Total de 20 a 35s: cerca de 45 a 70 palavras de fala somando tudo (a voz fala umas 2,3 palavras por segundo).
+- A 1ª cena é o gancho dos 0 a 3s, sempre com `visual` `mapa` (é quando as áreas se acendem). `destaque` deixa só aqueles avisos acesos na cena. `ficha` mostra o checklist (1 a 5 itens curtos) por cima do mapa.
+- `tela`: no máximo 70 caracteres, um destaque `**...**` no máximo. `fala`: frases curtas, números em algarismo, unidades por extenso ("quilômetros por hora", "milímetros"), dia da semana em vez de data com barra (a voz lê mal "11/12").
+- `ufs` enquadra o mapa: só PR, SC e RS (malha do IBGE em `assets/mapas/`). Use o estado mais afetado; dois estados só se o aviso cobrir os dois de forma parecida.
+- Fonte obrigatória: o aviso em `fontes` com `url` `https://alertas2.inmet.gov.br/<id>` e os números que a fala usa. Contagem de municípios do aviso vai em `numeros` dessa fonte.
+3. `roteiro.md` continua obrigatório (carimbo PROTOCOLO e fecho fixo), com a narração inteira, para Jordano ler o que a voz vai dizer.
+4. Não rode o `reel.py` aqui (o shell desta sessão não alcança o Inmet nem a voz). Commit na main: o workflow "Montar Reel de mapa" monta `video.mp4`, `capa.jpg` e `aviso-inmet.json` na pasta e chama o publicador. No RESUMO, diga que o vídeo é montado no Actions e que, se o workflow falhar, o post fica parado na fila (nada sai sem vídeo).
 
 ## 5. Produzir e conferir
 

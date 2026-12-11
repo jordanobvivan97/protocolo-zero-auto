@@ -62,6 +62,10 @@ Para dispensar a aprovação, troque `"modo_aprovacao": "pr"` por `"direto"` em 
 
 Quando a isca "Kit 72h" ou o guia estiverem no ar, mude `isca_ativa`, `guia_ativo` ou `link_bio_ativo` para `true`; antes disso o validador recusa CTA que aponte para eles.
 
-## Fase 2 (Reels)
+## Reels
 
-Cada post já sai com `roteiro.md`. Para publicar um Reel pelo agente: grave, coloque `video.mp4` (e opcionalmente `capa.jpg`) na pasta do post e mude `"tipo"` para `"reel"`. O publicador só solta Reel quando o vídeo existe. Voz sintética e montagem automática ficam para quando os carrosséis estiverem validados.
+**Reel de mapa (Alerta explicado, automático desde 11/12/2026).** Quando há aviso do Inmet no Sul, o agente escreve só as frases (bloco `reel` no post.json, ver GERAR.md 4.1). O workflow "Montar Reel de mapa" baixa os avisos na API oficial do Inmet, pinta os municípios na malha do IBGE nas cores oficiais, gera a voz (Edge TTS, voz pt-BR-AntonioNeural; se falhar, Piper offline), monta o MP4 1080x1920 e a capa, e chama o publicador. O vídeo não sai se o aviso não existir, não pegar o estado escolhido ou já tiver acabado. Para testar sem publicar: Actions, "Montar Reel de mapa", Run workflow, pasta `exemplos/reel-mapa/2026-12-11/01`.
+
+**Reel gravado por você.** Coloque `video.mp4` (e opcionalmente `capa.jpg`) na pasta do post e mude `"tipo"` para `"reel"`. O publicador só solta Reel quando o vídeo existe.
+
+A malha (`assets/mapas/sul-mun.json`) é gerada uma vez por `scripts/preparar_mapas.py`.

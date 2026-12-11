@@ -46,7 +46,7 @@ SUPER = 1.25  # o mapa é desenhado maior para o zoom lento não borrar
 ZOOM_FINAL = 1.07
 TXT_X0, TXT_X1 = 84, W - 150  # direita livre: botões do Instagram ficam ali
 VOZ = os.environ.get("REEL_VOZ", "pt-BR-AntonioNeural")
-VELOCIDADE = os.environ.get("REEL_VELOCIDADE", "-4%")
+VELOCIDADE = os.environ.get("REEL_VELOCIDADE", "+2%")
 CAPITAIS = {"SC": ("Florianópolis", -48.548, -27.595), "PR": ("Curitiba", -49.273, -25.428),
             "RS": ("Porto Alegre", -51.218, -30.035)}
 UF_NOME = {"PR": "Paraná", "SC": "Santa Catarina", "RS": "Rio Grande do Sul"}
@@ -89,7 +89,7 @@ def falar(texto, destino_wav):
         modelo = os.environ.get("PIPER_MODELO", str(RAIZ / ".piper" / "pt_BR-faber-medium.onnx"))
         subprocess.run(["piper", "--model", modelo, "--output_file", str(origem)], input=texto, text=True, check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(origem), "-ar", "48000", "-ac", "1",
-                    "-af", "highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-15:TP=-1.5",
+                    "-af", "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.35:stop_threshold=-45dB:stop_silence=0.28,highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-15:TP=-1.5",
                     str(destino_wav)], check=True)
     return duracao(destino_wav)
 
@@ -316,10 +316,12 @@ def ficha(cena, progresso):
     """Ficha de papel com o checklist; itens entram um a um ao longo da cena."""
     img = Image.new("RGBA", (MW, MH), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    x0, y0, x1, y1 = 70, 40, MW - 110, MH - 30
+    n_it = len(cena.get("itens", []))
+    x0, y0, x1 = 70, 40, MW - 110
+    y1 = min(MH - 30, y0 + 110 + (110 if cena.get("titulo") else 0) + n_it * 150 + 70)
     d.rectangle([x0 + 10, y0 + 14, x1 + 10, y1 + 14], fill=(8, 8, 9, 200))
     d.rectangle([x0, y0, x1, y1], fill=R.PAPEL + (255,), outline=(196, 188, 170, 255), width=2)
-    for fy in (y0 + 110, y1 - 110):
+    for fy in (y0 + 90, y1 - 90):
         d.ellipse([x0 + 22, fy - 11, x0 + 44, fy + 11], fill=R.GRAFITE + (255,))
     fm = R.fonte(R.MONO_B, 24)
     d.text((x0 + 80, y0 + 40), (cena.get("etiqueta") or "O QUE FAZER").upper(), font=fm, fill=R.TINTA_SUAVE)
@@ -381,10 +383,10 @@ def montar(pasta, offline=False):
     for i, c in enumerate(cenas):
         wav = tmp / f"c{i:02d}.wav"
         d = falar(c["fala"], wav)
-        dur = d + (0.55 if i == 0 else 0.4)
+        dur = d + (0.5 if i == 0 else 0.32)
         durs.append(dur)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af",
-                        f"adelay={250 if i == 0 else 120}:all=1,apad", "-t", f"{dur:.3f}", "-ar", "48000", "-ac", "1",
+                        f"adelay={250 if i == 0 else 90}:all=1,apad", "-t", f"{dur:.3f}", "-ar", "48000", "-ac", "1",
                         str(tmp / f"p{i:02d}.wav")], check=True)
     total = sum(durs)
     if total > 58:
