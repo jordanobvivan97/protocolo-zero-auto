@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-11T03:39",
+  "atualizado_em": "2026-12-12T03:30",
   "formatos": {
     "alerta": {
-      "posts": 10,
-      "mediana_alcance": 22.0,
+      "posts": 11,
+      "mediana_alcance": 23,
       "mediana_salv_env_por_alcance": 0.0,
-      "amostra": "pequena (10 de 15)"
+      "amostra": "pequena (11 de 15)"
     },
     "protocolo": {
       "posts": 11,
